@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101820">
+  <title>Agent × Java 学习晋级赛</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="学习晋级赛首页">
+        <span class="brand-mark" aria-hidden="true">XP</span>
+        <span>STUDY ARENA</span>
+      </a>
+      <span class="season-label"><span class="live-dot"></span>本地练习场</span>
+    </header>
+
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow">AGENT DEVELOPMENT · JAVA BACKEND</p>
+        <h1 id="page-title">打赢一局，<span>升一级。</span></h1>
+        <p class="hero-subtitle">选 Agent 或 Java 开局。做一个判断，马上看程序怎么跑。</p>
+      </div>
+      <div class="hero-emblem" aria-hidden="true">
+        <div class="emblem-ring"></div>
+        <div class="emblem-core"><span>01</span></div>
+        <span class="emblem-caption">FIRST MATCH</span>
+      </div>
+    </section>
+
+    <section class="trial-banner" id="trial-banner" hidden aria-live="polite"></section>
+
+    <section class="section-heading" aria-labelledby="tracks-title">
+      <div>
+        <p class="eyebrow">PICK YOUR LANE</p>
+        <h2 id="tracks-title">选择一条路线</h2>
+      </div>
+      <p class="section-note">约 2–5 分钟 · 赢了就能收工</p>
+    </section>
+
+    <section class="track-grid" aria-label="学习路线">
+      <article class="track-card agent-card">
+        <div class="track-card-head">
+          <div class="track-icon agent-icon" aria-hidden="true">A</div>
+          <div>
+            <p class="track-overline">AGENT DEVELOPMENT</p>
+            <h3>Agent 开发</h3>
+          </div>
+          <span class="rank-chip" id="agent-rank">新秀</span>
+        </div>
+        <p class="scenario">库存工具已经返回「3 件」，Agent 却准备再查。</p>
+        <div class="win-condition">
+          <span class="condition-icon" aria-hidden="true">✓</span>
+          <span>只查一次 · 答对库存 · 正常结束</span>
+        </div>
+        <div class="track-card-foot">
+          <span class="round-label" id="agent-stage">首胜晋级：工具回传</span>
+          <button class="launch-button agent-button" type="button" data-start="agent">
+            <span>开始 Agent</span><span aria-hidden="true">↗</span>
+          </button>
+        </div>
+      </article>
+
+      <article class="track-card java-card">
+        <div class="track-card-head">
+          <div class="track-icon java-icon" aria-hidden="true">J</div>
+          <div>
+            <p class="track-overline">JAVA BACKEND</p>
+            <h3>Java 后端</h3>
+          </div>
+          <span class="rank-chip" id="java-rank">起步</span>
+        </div>
+        <p class="scenario">用户 A 连点两次。全局限额也把用户 B 拦住了。</p>
+        <div class="win-condition">
+          <span class="condition-icon" aria-hidden="true">✓</span>
+          <span>A 首次通过 · A 再次拦截 · B 正常通过</span>
+        </div>
+        <div class="track-card-foot">
+          <span class="round-label" id="java-stage">首胜晋级：用户限流</span>
+          <button class="launch-button java-button" type="button" data-start="java">
+            <span>开始 Java</span><span aria-hidden="true">↗</span>
+          </button>
+        </div>
+      </article>
+    </section>
+
+    <section class="battle-panel" id="battle-panel" hidden aria-labelledby="battle-title"></section>
+
+    <section class="how-it-works" aria-label="晋级规则">
+      <div class="rule-item">
+        <span class="rule-number">01</span>
+        <div><strong>选一个动作</strong><span>每局只有一个关键判断</span></div>
+      </div>
+      <div class="rule-item">
+        <span class="rule-number">02</span>
+        <div><strong>马上看回放</strong><span>程序逐步展示实际结果</span></div>
+      </div>
+      <div class="rule-item">
+        <span class="rule-number">03</span>
+        <div><strong>赢了就晋级</strong><span>想研究时再打开源码</span></div>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      <span>每条路线单独记录段位</span>
+      <span>Java 21 · 本地运行 · 固定场景</span>
+    </footer>
+  </main>
+</body>
+</html>
