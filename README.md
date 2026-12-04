@@ -6,11 +6,12 @@
 
 ## 从哪里开始
 
-1. 先打开 [学习总计划](docs/learning-plan.md)，了解完整路线和每日四小时安排。
-2. 学习难以启动时，先玩一局 [Agent × Java 晋级赛](study-arcade/README.md)。一局约 2–5 分钟，赢一局就可以收工。
-3. 查看 [首周四条研读安排](docs/weekly-curriculum.md)，据实际进度选择下一小节。
-4. 需要知道续读位置时，打开 [学习进度](progress/README.md)。状态按实际证据更新；未记录的内容不视为已完成。
-5. 每次学习后复制 [学习记录模板](progress/learning-log-template.md)，记录实际读到的范围、独立复述、帮助和变式结果。
+1. 打开 [学习晋级地图](docs/learning-game-map.md)，先看六关主线、当前 Boss 和通关奖励。
+2. 通过 [学习总计划](docs/learning-plan.md) 查看四小时路线与验收规则。
+3. 学习难以启动时，先玩一局 [Agent × Java 晋级赛](study-arcade/README.md)。一局约 2–5 分钟，赢一局就可以收工。
+4. 查看 [首周四条研读安排](docs/weekly-curriculum.md)，据实际进度选择下一小节。
+5. 需要知道续读位置时，打开 [学习进度](progress/README.md)。状态按实际证据更新；未记录的内容不视为已完成。
+6. 每次学习后复制 [学习记录模板](progress/learning-log-template.md)，记录实际读到的范围、独立复述、帮助和变式结果。
 
 ## 学习路线
 
